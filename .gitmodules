@@ -6,3 +6,4 @@
 	path = pot3d
 	url = https://github.com/predsci/pot3d
 	ignore = untracked
+	branch = stdpar_ompdata
